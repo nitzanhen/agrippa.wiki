@@ -1,11 +1,19 @@
 Welcome to the agrippa wiki!
 
-Feature pages:
+# Docs & Tutorials
 - [The Post Command cookbook 🍲](https://github.com/NitzanHen/agrippa/wiki/Post-Command-cookbook-%F0%9F%8D%B2)
 - [Using `--base-dir` and `--dest`](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest)
 
-Releases (changelog):
+# Posts & Articles
+See what people have said about Agrippa on the different platforms!
+
+- [Enhance your React workflow with this new tool](https://dev.to/itaylisaey/enhance-your-react-workflow-with-this-new-tool-1kmg) - By [@ItayLisaey](https://github.com/ItayLisaey), 26/09/21 ([also available on Medium](https://link.medium.com/gz67k3UGRjb))
+- [Create React Components from The Command Line with Agrippa](https://blog.bitsrc.io/create-react-components-from-the-command-line-with-agrippa-621a6f4d19e8) - By [@nsebhastian](https://github.com/nsebhastian), 23/09/21
+- [Agrippa v1.1.0 introduces base directories and post commands](https://dev.to/nitzanhen/agrippa-v1-1-0-introduces-base-directories-and-post-commands-ogo) - By [@NitzanHen](https://github.com/NitzanHen) (me), 07/09/21
+- [Meet Agrippa, the React CLI for component generation](https://dev.to/nitzanhen/meet-agrippa-the-react-cli-for-component-generation-26pk) - By [@NitzanHen](https://github.com/NitzanHen) (me), 11/08/21
+
+> To have your article added to this list, please [open an issue](https://github.com/NitzanHen/agrippa/issues)!
+
+# Releases (changelog):
 - [v1.1.1](https://github.com/NitzanHen/agrippa/releases/tag/v1.1.1)
 - [v1.1.0](https://github.com/NitzanHen/agrippa/releases/tag/v1.1.0)
-
-> (This page is still a WIP. If you have any corrections or suggestions, please [open an issue!](https://github.com/NitzanHen/agrippa/issues))
