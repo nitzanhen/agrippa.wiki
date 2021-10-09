@@ -16,7 +16,7 @@ Think of these as variables, which are substituted on the fly with their actual 
 Dynamic values aside, a post-command should look very similar to a command written in a terminal (or a `package.json` script, for exmaple).
 The existing variables are:
 
-- `<compoenntPath>`: The path at which a component's JS/TS file is created.
+- `<componentPath>`: The path at which a component's JS/TS file is created.
 - `<stylesPath>`: The path at which a component's styles file is created.
 - `<dirPath>`: The directory in which the files are created (note that if the `--flat` flag is passed, the directory may contain additional files).
 
