@@ -15,20 +15,20 @@ This document lists and describes all options of `agrippa gen`.
   * [stylingModule](#stylingmodule)
 - [File options](#file-options)
   * [baseDir](#basedir)
-  * [dest (destination)](#dest--destination-)
-  * [allowOutsideBase (allow-outside-base)](#allowoutsidebase--allow-outside-base-)
+  * [dest](#dest--destination-)
+  * [allowOutsideBase](#allowoutsidebase--allow-outside-base-)
   * [flat](#flat)
 - [Miscellaneous options](#miscellaneous-options)
-  * [postCommand (post-command)](#postcommand--post-command-)
+  * [postCommand](#postcommand--post-command-)
   * [overwrite](#overwrite)
   * [debug](#debug)
 
 # General notes
 - Agrippa accepts option names in two formats: camel case and kebab case (for one-word names, the formats are the same).
-- Camel case names should be used in `.agripparc.json`, and kebab case in the command line (though both formats are supported in both places, technically).
-- The option headers listed below are all in camel case, i.e. how they would be used in a config. The command line (kebab case) variants can be found below the header, along with any aliases for the option.
-- For each option, its accepted type, default value (where one exists), description and since which version it exists are described.
-- Also, for each option, it is how it should be used. The general guideline is this: if an option would be set for all or most components in a project, it belongs in the config. If it's not, it should be used in the command line.
+- Camel case names should be used in `.agripparc.json`, and kebab case in the command-line (though both formats are supported in both places, technically).
+- The option headers listed below are all in camel case, i.e. how they would be used in a config. The command-line (kebab case) variants can be found below the header, along with any aliases for the option
+- For each option, the following information is described: its command-line usage, type, default value, description, how it should be used (through the config or in the command-line), and in which version it was added.
+- The general rule of thumb for where an option belongs is this: if an option would be set for all or most components in a project, it belongs in the config. Otherwise, it should be used in the command-line.
 
 
 # Code options
@@ -60,7 +60,7 @@ Whether the component is meant to have children or not. <br/>
 If `true`, the `children` prop is included in the function params and the template JSX. <br/>
 Also, in a Typescript project, the `children` option determines whether the component is typed as `React.VFC` (`false`) or `React.FC` (`true`).
 
-The `children` option would usually be *used in the command line*.
+The `children` option would usually be *used in the command-line*.
 
 **Since**: v1.0.0
 
@@ -73,11 +73,11 @@ The `children` option would usually be *used in the command line*.
 **Default**: `true` if the CLI manages to find a `tsconfig.json` file, false otherwise.
 
 Whether to generate Typescript components. 
-This option affects both the extensions of the files generated (`.tsx` in TS projects, `.jsx` in JS projects), and affects the code of the component itself (mostly in type of the component or its props).
+This option affects both the extension of the generated code file (`.tsx` in TS projects, `.jsx` in JS projects), and the code itself (mostly the type of the component and its props).
 
-Unless explicitely set otherwise, this option sets `props` to `ts`.
+Unless explicitly set otherwise, this option sets `props` to `ts`.
 
-The default search for a `tsconfig.json` file is sufficient to determine whether the project is a Typescript or Javascript project in most cases, so in typical use-cases the `typescript` option need not be set, in the config or the command line. In the rare cases that it does need to be set, it probably belongs *in the config*.
+The default search for a `tsconfig.json` file is sufficient to determine whether the project is a Typescript or JavaScript project in most cases, so in typical use-cases the `typescript` option need not be set, in the config or the command-line. In the rare cases that it does need to be set, it probably belongs *in the config*.
 
 **Since**: v1.0.0
 
@@ -85,12 +85,12 @@ The default search for a `tsconfig.json` file is sufficient to determine whether
 ## importReact 
 **Command-line usage**: `--import-react` <br/>
 **Type**: `boolean` <br/>
-**Default**: `true` if the CLI manages to find a `tsconfig.json` file and it has a `jsx` field under `compilerOptions` with `react-jsx` or `react-jsxdev`. `false` otherwise.
+**Default**: `true` if the CLI manages to find a `tsconfig.json` file and it has a `jsx` field under `compilerOptions` with `react-jsx` or `react-jsxdev` as the value. `false` otherwise.
 
 Whether to import React at the top of the component. <br/>
-This should be used for newer projects, which use [the new JSX transform](https://reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html).
+This should be set for newer projects, which use [the new JSX transform](https://reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html).
 
-This option would typically not be set for Typescript projects, as the default test covers most typical cases. For Javascript projects, it should be set *in the config*.
+This option doesn't typically need to be set for Typescript projects, as the default test covers most cases. For Javascript projects, it should be set *in the config*.
 
 **Since**: v1.0.0
 
@@ -154,7 +154,7 @@ const Component = memo(function Component(props) {
 });
 ```
 
-This should typically be set *in the command line*.
+This should typically be set *in the command-line*.
 
 **Since**: v1.2.0
 
@@ -206,41 +206,41 @@ If you're using CSS or SCSS, and there's no explicit requirement *not* to use mo
 
 Path to a base directory which components should be generated inside of (directly or nested).
 
-For more info, check out our guide on [using --base-dir and --dest](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest).
+For more info, check out our guide on [Using baseDir and dest](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest).
 
 This option should always be set *in the config*.
 
 **Since**: v1.1.0
 
 
-## dest (destination)
+## dest
 
 **Aliases**: `destination`
 **Command-line usage**: `--dest <value>`, `--destination <value>` <br/>
 **Type**: `string` (a path) <br/>
 **Default**: `.`
 
-`dest` allows the user to generate the component at a path relative to `baseDir`. It's mostly used to augment or modify the generation path in the command line when creating the component itself.
+`dest` allows the user to generate the component at a path relative to `baseDir`. It's mostly used to augment or modify the generation path in the command-line when creating the component itself.
 `dest` is resolved *relative to `baseDir`*.
 
-For more info, check out our guide on [using --base-dir and --dest](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest).
+For more info, check out our guide on [Using baseDir and dest](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest).
 
-This option should typically be used *in the command line*.
+This option should typically be used *in the command-line*.
 
 **Since**: v1.1.0
 
 
-## allowOutsideBase (allow-outside-base)
+## allowOutsideBase
 
 **Command-line usage**: `--allow-outside-base` <br/>
 **Type**: `string` (a path) <br/>
 **Default**: The current working directory.
 
-By default, Agrippa does not allow components to be specified outside `baseDir`. To allow this behaviour, set `allowOutsideBase: true` in the config or `--allow-outside-base` in the command line.
+By default, Agrippa does not allow components to be specified outside `baseDir`. To allow this behaviour, set `allowOutsideBase: true` in the config or `--allow-outside-base` in the command-line.
 
 For more info, check out our guide on [Using baseDir and dest](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest).
 
-This option could be used *either in the config or the command line*, depending on the use-case.
+This option could be used *either in the config or the command-line*, depending on the use-case.
 
 **Since**: v1.1.0
 
@@ -255,24 +255,24 @@ By default, Agrippa generates a dedicated directory for the generated component;
 
 The `flat` option tells Agrippa to *not* generate a dedicated directory, and instead generate the component files directly at the resolved path. In this case, *the component file* will have the same name as the component; the style file, if generated, will have the same name.
 
-This option could be used *either in the config or the command line*, depending on the use-case.
+This option could be used *either in the config or the command-line*, depending on the use-case.
 
 **Since**: v1.1.0
 
 
 # Miscellaneous options
 
-## postCommand (post-command)
+## postCommand
 
 **Command-line usage**: `--post-command <value>` <br/>
 **Type**: `string` (command) <br/>
 **Default**: none.
 
-`postCommand` allows a custom command to be run after having generated a component. This allows for some cool functionality, such as opening an IDE at the newly generated files automatically, or linting the file.
+`postCommand` allows a custom command to be run after having generated a component. This allows for some cool functionality, such as opening an IDE at the newly generated files automatically or linting them.
 
 For more information about how to implement a post command and some neat uses, check out the [Post Command cookbook 🍲](https://github.com/NitzanHen/agrippa/wiki/Post-Command-cookbook-%F0%9F%8D%B2).
 
-This option would typically be used *in the config*, but can be used in the command line if necessary.
+This option would typically be used *in the config*, but can be used in the command-line if necessary.
 
 **Since**: v1.1.0
 
@@ -283,9 +283,9 @@ This option would typically be used *in the config*, but can be used in the comm
 **Type**: `boolean` <br/>
 **Default**: `false`
 
-By default, Agrippa prevents the generation of a component over an existing components, to prevent a loss of useful code. `--overwrite` tells Agrippa to replace existing files, if any are found.
+By default, Agrippa prevents the generation of a component over an existing components, to prevent a loss of code. `--overwrite` tells Agrippa to replace existing files, if any are found.
 
-This option would typically be used *in the command line*.
+This option would typically be used *in the command-line*.
 
 **Since**: v1.0.0
 
@@ -298,7 +298,7 @@ This option would typically be used *in the command line*.
 
 The `debug` flag makes Agrippa print out additional debug information. It's quite useful when debugging.
 
-This option would typically be used *in the command line*.
+This option would typically be used *in the command-line*.
 
 **Since**: v1.0.0
 
