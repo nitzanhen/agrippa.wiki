@@ -25,7 +25,7 @@ If you need to set `baseDir` through the CLI, use the `--base-dir` flag.
 `baseDir`'s value should typically be a relative path. It's resolved as such:
 - If `baseDir` is not specified, the current working directory is taken.
 - If `baseDir` is specified and an Agrippa config file (`.agripparc.json`) is present, `baseDir` is resolved relative to it. 
-- If `baseDir` is specified and no Agrippa config file is found, `baseDir` is resolved relative to the project's `package.json` file, under the assumption that it marks the project's root; if no `package.json` file is found, the CLI exists with an error message.
+- If `baseDir` is specified and no Agrippa config file is found, `baseDir` is resolved relative to the project's `package.json` file, under the assumption that it marks the project's root; if no `package.json` file is found, the CLI exits with an error message.
 
 Given that close to all React projects have a `package.json` file at their root directory, this means the CLI will seldom fail. If, for some reason, neither `agripparc.json` nor `package.json` are present in your project, don't use `baseDir` (`dest` will still work).
 
