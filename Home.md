@@ -1,7 +1,9 @@
 Welcome to the agrippa wiki!
 
-# Docs & Tutorials
-- [`agrippa gen` options](https://github.com/NitzanHen/agrippa/wiki/The-complete-list-of-generation-options)
+# Docs & Guides
+- [The Complete List of Generation Options](https://github.com/NitzanHen/agrippa/wiki/The-complete-list-of-generation-options)
+<div/>
+
 - [The Post Command cookbook 🍲](https://github.com/NitzanHen/agrippa/wiki/Post-Command-cookbook-%F0%9F%8D%B2)
 - [Using `--base-dir` and `--dest`](https://github.com/NitzanHen/agrippa/wiki/Using-baseDir-and-dest)
 
