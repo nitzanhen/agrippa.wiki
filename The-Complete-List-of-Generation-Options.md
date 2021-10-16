@@ -1,6 +1,29 @@
-# Table of contents
+This document lists and describes all options of `agrippa gen`.
 
-# ℹ️ General notes (about this document)
+# Table of Contents
+- [General notes](#general-notes)
+- [Code options](#code-options)
+  * [props](#props)
+  * [children](#children)
+  * [typescript](#typescript)
+  * [importReact](#importreact)
+  * [exportType](#exporttype)
+  * [declaration](#declaration)
+  * [memo](#memo)
+- [Styling options](#styling-options)
+  * [styling](#styling)
+  * [stylingModule](#stylingmodule)
+- [File options](#file-options)
+  * [baseDir](#basedir)
+  * [dest (destination)](#dest--destination-)
+  * [allowOutsideBase (allow-outside-base)](#allowoutsidebase--allow-outside-base-)
+  * [flat](#flat)
+- [Miscellaneous options](#miscellaneous-options)
+  * [postCommand (post-command)](#postcommand--post-command-)
+  * [overwrite](#overwrite)
+  * [debug](#debug)
+
+# General notes
 - Agrippa accepts option names in two formats: camel case and kebab case (for one-word names, the formats are the same).
 - Camel case names should be used in `.agripparc.json`, and kebab case in the command line (though both formats are supported in both places, technically).
 - The option headers listed below are all in camel case, i.e. how they would be used in a config. The command line (kebab case) variants can be found below the header, along with any aliases for the option.
