@@ -1,27 +1,29 @@
 This document lists and describes all options of `agrippa gen`.
 
-# Table of Contents
+## Table of Contents
 - [General notes](#general-notes)
 - [Code options](#code-options)
-  * [props](#props)
-  * [children](#children)
-  * [typescript](#typescript)
-  * [importReact](#importreact)
-  * [exportType](#exporttype)
-  * [declaration](#declaration)
-  * [memo](#memo)
+  - [props](#props)
+  - [children](#children)
+  - [typescript](#typescript)
+  - [importReact](#importreact)
+  - [exportType](#exporttype)
+  - [declaration](#declaration)
+  - [memo](#memo)
+  - [reactNative](#reactnative)
 - [Styling options](#styling-options)
-  * [styling](#styling)
-  * [stylingModule](#stylingmodule)
+  - [styling](#styling)
+  - [stylingModule](#stylingmodule)
 - [File options](#file-options)
-  * [baseDir](#basedir)
-  * [dest](#dest--destination-)
-  * [allowOutsideBase](#allowoutsidebase--allow-outside-base-)
-  * [flat](#flat)
+  - [baseDir](#basedir)
+  - [dest](#dest)
+  - [allowOutsideBase](#allowoutsidebase)
+  - [flat](#flat)
+  - [separateIndex](#separateindex)
 - [Miscellaneous options](#miscellaneous-options)
-  * [postCommand](#postcommand--post-command-)
-  * [overwrite](#overwrite)
-  * [debug](#debug)
+  - [postCommand](#postcommand)
+  - [overwrite](#overwrite)
+  - [debug](#debug)
 
 # General notes
 - Agrippa accepts option names in two formats: camel case and kebab case (for one-word names, the formats are the same).
@@ -46,6 +48,8 @@ This document lists and describes all options of `agrippa gen`.
 - `jsdoc`: Generates JSDoc type hints for props (a `@typedef` and a `@type`).
 - `prop-types`: Generates [prop-types](https://www.npmjs.com/package/prop-types) for props.
 - `none`: Generate no props.
+
+Note that the `typescript` flag *is required* for `props=ts`.  
 
 This option would typically not be set for Typescript projects, as the `typescript` flag implies that `props` is `ts`. For Javascript projects, it should be set *through the config*.
 
@@ -158,6 +162,33 @@ This should typically be set *in the command-line*.
 
 **Since**: v1.2.0
 
+## reactNative
+
+**Command-line usage**: `--react-native` <br/>
+**Type**: `boolean` <br/>
+**Default**: `true` if `react-native` is a dependency in the project's `package.json`, `false` otherwise.
+
+Generates a [React Native](https://reactnative.dev/) component.
+
+> Note: this flag requires the `styling` flag to be either `react-native` or `none`.
+
+Exmaple:
+```javascript
+import React from 'react';
+import { View } from 'react-native';
+
+export const ReactNativeButton = () => {
+	
+	return (
+		<View></View>
+	);
+};
+```
+
+Since Agrippa's check is sufficient for a typical React Native project, this flag would typically need not be set by the user.
+
+**Since**: v1.3.0
+
 
 # Styling options
 > These are options related to styling.
@@ -165,22 +196,20 @@ This should typically be set *in the command-line*.
 ## styling
 
 **Command-line usage**: `--styling <value>` <br/>
-**Type**: One of `css`, `scss`, `jss`, `mui`, `none` <br/>
+**Type**: One of `css`, `scss`, `jss`, `mui`, `react-native`, `none` <br/>
 **Default**: `none`
 
 Which styling solution to generate. The possible value are:
 - `css`: Generates a `css` file.
 - `scss`: Generates a `scss` file.
 - `jss`: Generates a `useStyles` hook above the component with `react-jss`'s `createUseStyles`. For info see [the react-jss package](https://cssinjs.org/react-jss/?v=v10.8.0#jss-integration-with-react).
-- `mui`: Generates a `useStyles` hook above the component with `material-ui`'s `makeStyles`. For more info see [makeStyles](https://v4.mui.com/styles/api/#makestyles-styles-options-hook). <br/> Note: this generates styles for `material-ui` v4. Support for v5 will be implemented in the near future.
+- `mui`: Generates a `useStyles` hook above the component with `material-ui`'s `makeStyles`. For more info see [makeStyles](https://v4.mui.com/styles/api/#makestyles-styles-options-hook). <br/> Note: this generates styles for `material-ui` v4.
+- `react-native`: Generates a React Native [StyleSheet](https://reactnative.dev/docs/stylesheet).
 - `none`: Generates no styles.
-
-> In the near future, support will also be added for mui v5, react native Stylesheets and `styled-components`.
 
 This should typically be set *in the config*.
 
 **Since**: v1.0.0
-
 
 ## stylingModule
 
@@ -215,7 +244,7 @@ This option should always be set *in the config*.
 
 ## dest
 
-**Aliases**: `destination`
+**Aliases**: `destination` <br/>
 **Command-line usage**: `--dest <value>`, `--destination <value>` <br/>
 **Type**: `string` (a path) <br/>
 **Default**: `.`
@@ -258,6 +287,23 @@ The `flat` option tells Agrippa to *not* generate a dedicated directory, and ins
 This option could be used *either in the config or the command-line*, depending on the use-case.
 
 **Since**: v1.1.0
+
+
+## separateIndex
+
+**Command-line usage**: `--separate-index` <br/>
+**Type**: `boolean` <br/>
+**Default**: `true`
+
+In the `separateIndex` generation scheme, Agrippa creates one file for the component's code, and one `index` file, whose purpose is to allow importing exports from the component's directory elegantly (the import path can then be `<path>/<to>/<directory>/Component` instead of `<path>/<to>/<directory>/Component/Component`).
+
+Without `separate-index`, Agrippa places the component's code directly in the `index` file.
+
+The `separate-index` scheme improves the developer experience, and is therefore recommended.
+
+> Note: the `flat` option overrides this flag.
+
+**Since**: v1.3.0
 
 
 # Miscellaneous options
