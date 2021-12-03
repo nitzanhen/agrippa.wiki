@@ -10,6 +10,7 @@ Welcome to the agrippa wiki!
 # Posts & Articles
 See what people have said about Agrippa on the different platforms!
 
+- [Agrippa 1.2 is out 🎉🎉](https://dev.to/nitzanhen/agrippa-12-is-out-13jl) - By [@NitzanHen](https://github.com/NitzanHen) (me), 21/10/21
 - [Enhance your React workflow with this new tool](https://dev.to/itaylisaey/enhance-your-react-workflow-with-this-new-tool-1kmg) - By [@ItayLisaey](https://github.com/ItayLisaey), 26/09/21 ([also available on Medium](https://link.medium.com/gz67k3UGRjb))
 - [Create React Components from The Command Line with Agrippa](https://blog.bitsrc.io/create-react-components-from-the-command-line-with-agrippa-621a6f4d19e8) - By [@nsebhastian](https://github.com/nsebhastian), 23/09/21
 - [Agrippa v1.1.0 introduces base directories and post commands](https://dev.to/nitzanhen/agrippa-v1-1-0-introduces-base-directories-and-post-commands-ogo) - By [@NitzanHen](https://github.com/NitzanHen) (me), 07/09/21
