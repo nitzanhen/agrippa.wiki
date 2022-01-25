@@ -19,6 +19,9 @@ The existing variables are:
 - `<componentPath>`: The path at which a component's JS/TS file is created.
 - `<stylesPath>`: The path at which a component's styles file is created.
 - `<dirPath>`: The directory in which the files are created (note that if the `--flat` flag is passed, the directory may contain additional files).
+- `<indexPath>`: The path at which an index file for the component is created, if applicable. Added in v1.3.0.
+- `<ComponentName>`: The component's name, in *pascal case* (e.g. `NiceButton`). Added in v1.4.0.
+- `<Ccomponent-name>`: The component's name, in *kebab case* (e.g. `nide-button`). Added in v1.4.0.
 
 ### Opening an IDE at the generated path
 
