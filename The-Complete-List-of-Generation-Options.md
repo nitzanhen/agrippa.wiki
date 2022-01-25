@@ -218,7 +218,7 @@ Which styling solution to generate. The possible value are:
 - `jss`: Generates a `useStyles` hook above the component with `react-jss`'s `createUseStyles`. For info see [the react-jss package](https://cssinjs.org/react-jss/?v=v10.8.0#jss-integration-with-react).
 - `mui`: Generates a `useStyles` hook above the component with `material-ui`'s `makeStyles`. For more info see [makeStyles](https://v4.mui.com/styles/api/#makestyles-styles-options-hook). <br/> Note: this generates styles for `material-ui` v4.
 - `react-native`: Generates a React Native [StyleSheet](https://reactnative.dev/docs/stylesheet). Added in v1.3.0.
-- `styled-components`: Generates a `<ComponentName>.styles.ts` file, with a basic `styled-components` starter template.
+- `styled-components`: Generates a `<ComponentName>.styles.ts` file, with a basic `styled-components` starter template. Added in v1.4.0
 - `none`: Generates no styles.
 
 This should typically be set *in the config*.
