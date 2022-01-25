@@ -10,6 +10,8 @@ Welcome to the agrippa wiki!
 # Posts & Articles
 See what people have said about Agrippa on the different platforms!
 
+- [Why we used Docker for testing](https://dev.to/nitzanhen/why-we-used-docker-for-testing-p1d) By [@NitzanHen](https://github.com/NitzanHen) (me), 29/12/21
+- [Agrippa 1.3 is out 🎉🎉🎉](https://dev.to/nitzanhen/agrippa-13-is-out-4g0n) - By [@NitzanHen](https://github.com/NitzanHen) (me), 4/12/21
 - [Agrippa 1.2 is out 🎉🎉](https://dev.to/nitzanhen/agrippa-12-is-out-13jl) - By [@NitzanHen](https://github.com/NitzanHen) (me), 21/10/21
 - [Enhance your React workflow with this new tool](https://dev.to/itaylisaey/enhance-your-react-workflow-with-this-new-tool-1kmg) - By [@ItayLisaey](https://github.com/ItayLisaey), 26/09/21 ([also available on Medium](https://link.medium.com/gz67k3UGRjb))
 - [Create React Components from The Command Line with Agrippa](https://blog.bitsrc.io/create-react-components-from-the-command-line-with-agrippa-621a6f4d19e8) - By [@nsebhastian](https://github.com/nsebhastian), 23/09/21
@@ -19,6 +21,8 @@ See what people have said about Agrippa on the different platforms!
 > To have your article added to this list, please [open an issue](https://github.com/NitzanHen/agrippa/issues)!
 
 # Releases (changelog)
+- [v1.3.2](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.2)
+- [v1.3.1](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.1)
 - [v1.3.0](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.0)
 - [v1.2.1](https://github.com/NitzanHen/agrippa/releases/tag/v1.2.1)
 - [v1.2.0](https://github.com/NitzanHen/agrippa/releases/tag/v1.2.0)
