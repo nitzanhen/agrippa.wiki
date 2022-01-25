@@ -6,6 +6,7 @@ This document lists and describes all options of `agrippa gen`.
   - [props](#props)
   - [children](#children)
   - [typescript](#typescript)
+  - [tsPropsDeclaration](#tspropsdeclaration)
   - [importReact](#importreact)
   - [exportType](#exporttype)
   - [declaration](#declaration)
@@ -84,6 +85,18 @@ Unless explicitly set otherwise, this option sets `props` to `ts`.
 The default search for a `tsconfig.json` file is sufficient to determine whether the project is a Typescript or JavaScript project in most cases, so in typical use-cases the `typescript` option need not be set, in the config or the command-line. In the rare cases that it does need to be set, it probably belongs *in the config*.
 
 **Since**: v1.0.0
+
+## tsPropsDeclaration
+**Command-line usage**: `--ts-props-declaration` <br/>
+**Type**: One of `'interface'`, `'type'` or `undefined`. <br/>
+**Default**: `'interface'` if the `typescript` option is set, `undefined` otherwise.
+
+For Typescript projects, whether to generate props as an interface or as a type.
+For non-Typescript projects, this option is ignored (and set to `undefined` by default).
+
+Using interfaces or types for props is typically a matter of convention, so this option would typically be set *in the config*.
+
+**Since**: v1.4.0
 
 
 ## importReact 
@@ -204,7 +217,8 @@ Which styling solution to generate. The possible value are:
 - `scss`: Generates a `scss` file.
 - `jss`: Generates a `useStyles` hook above the component with `react-jss`'s `createUseStyles`. For info see [the react-jss package](https://cssinjs.org/react-jss/?v=v10.8.0#jss-integration-with-react).
 - `mui`: Generates a `useStyles` hook above the component with `material-ui`'s `makeStyles`. For more info see [makeStyles](https://v4.mui.com/styles/api/#makestyles-styles-options-hook). <br/> Note: this generates styles for `material-ui` v4.
-- `react-native`: Generates a React Native [StyleSheet](https://reactnative.dev/docs/stylesheet).
+- `react-native`: Generates a React Native [StyleSheet](https://reactnative.dev/docs/stylesheet). Added in v1.3.0.
+- `styled-components`: Generates a `<ComponentName>.styles.ts` file, with a basic `styled-components` starter template.
 - `none`: Generates no styles.
 
 This should typically be set *in the config*.
