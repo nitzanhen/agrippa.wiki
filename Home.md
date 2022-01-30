@@ -10,6 +10,7 @@ Welcome to the agrippa wiki!
 # Posts & Articles
 See what people have said about Agrippa on the different platforms!
 
+- [Getting started with Agrippa, the React CLI](https://dev.to/nitzanhen/getting-started-with-agrippa-the-react-cli-5631) By [@NitzanHen](https://github.com/NitzanHen) (me), 30/01/22
 - [Why we used Docker for testing](https://dev.to/nitzanhen/why-we-used-docker-for-testing-p1d) By [@NitzanHen](https://github.com/NitzanHen) (me), 29/12/21
 - [Agrippa 1.3 is out 🎉🎉🎉](https://dev.to/nitzanhen/agrippa-13-is-out-4g0n) - By [@NitzanHen](https://github.com/NitzanHen) (me), 4/12/21
 - [Agrippa 1.2 is out 🎉🎉](https://dev.to/nitzanhen/agrippa-12-is-out-13jl) - By [@NitzanHen](https://github.com/NitzanHen) (me), 21/10/21
