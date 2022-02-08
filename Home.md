@@ -22,6 +22,7 @@ See what people have said about Agrippa on the different platforms!
 > To have your article added to this list, please [open an issue](https://github.com/NitzanHen/agrippa/issues)!
 
 # Releases (changelog)
+- [v1.4.0](https://github.com/NitzanHen/agrippa/releases/tag/v1.4.0)
 - [v1.3.2](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.2)
 - [v1.3.1](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.1)
 - [v1.3.0](https://github.com/NitzanHen/agrippa/releases/tag/v1.3.0)
