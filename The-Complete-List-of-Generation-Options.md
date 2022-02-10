@@ -102,7 +102,7 @@ Using interfaces or types for props is typically a matter of convention, so this
 ## importReact 
 **Command-line usage**: `--import-react` <br/>
 **Type**: `boolean` <br/>
-**Default**: `true` if the CLI manages to find a `tsconfig.json` file and it has a `jsx` field under `compilerOptions` with `react-jsx` or `react-jsxdev` as the value. `false` otherwise.
+**Default**: `true`, unless the CLI manages to find a `tsconfig.json` file *and* it has a `jsx` field under `compilerOptions` *and* the field's value is `react-jsx` or `react-jsxdev`.
 
 Whether to import React at the top of the component. <br/>
 This should be set for newer projects, which use [the new JSX transform](https://reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html).
